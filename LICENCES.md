@@ -25,6 +25,17 @@ Everything else in this folder was written new for this entry.
 
 What they do: React draws the screen. Tesseract turns the photo into text on the device. The two data files are its English and Arabic reading models. The npm packages say MIT; the original data comes from the Tesseract project, which is Apache-2.0. Zod checks the shape of data.
 
+## The word list
+
+`data/english.txt.gz` has about 69,000 English words. The app uses it to notice a word that nobody prints, and to call that line "not clear". It never changes a letter. `scripts/words.ts` made it from two lists, and keeps the words that stand in both:
+
+| List | Terms |
+|---|---|
+| The words inside Tesseract's English reading model | Apache-2.0, as above |
+| "web2", Webster's Second International of 1934, as it comes with macOS and BSD | The note that comes with it says that the copyright of 1934 has lapsed |
+
+Words that are newer than 1934 were added by hand.
+
 ## In the optional helper server, only used with a key
 
 | Part | Version | Licence |

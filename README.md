@@ -1,10 +1,10 @@
 # Paper Aloud
 
-Know what the letter says, and know that it's true.
+Know what the page says, and know when it isn't sure.
 
 **Try it: https://perebonilado.github.io/paper-aloud/**
 
-Paper Aloud is for people who can't read the letter in front of them. Take a photo of it. The app tells you what the letter wants, shows where each fact is on the page, helps you fill in the form, and reminds you before the date.
+Paper Aloud is for people who can't read the paper in front of them. Take a photo of it. The app reads you every line, tells you which lines you have not heard yet, shows where each fact is on the page, helps you fill in the form, and reminds you before the date.
 
 - The photo is read on your device.
 - Nothing is saved without your yes.
